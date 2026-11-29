@@ -14,6 +14,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="site-header.css">
+<link rel="stylesheet" href="review-cards.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,7 +55,17 @@
 </script>
 </head>
 <body id="top">
-<header><a class="brand" href="#top" aria-label="お塩浩太郎 東大前店 ページ先頭へ"><img src="logo.png" alt="">お塩浩太郎 東大前店</a><nav aria-label="ページ内案内"><a href="#menu">メニュー</a><a href="#delivery">デリバリー</a><a href="#visit">アクセス</a><a href="#column">コラム</a></nav><div class="affiliation"><span>食べログ百名店9年連続受賞中<br>ラーメンにっこう 系列店</span></div></header>
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="お塩浩太郎 東大前店 トップへ"><img src="logo.png" alt="">お塩浩太郎 東大前店</a>
+  <nav aria-label="サイト内案内">
+    <a href="#menu">メニュー</a>
+    <a href="#delivery">デリバリー</a>
+    <a href="#visit">アクセス</a>
+    <a href="#reviews">お客様の声</a>
+    <a href="#column">コラム</a>
+  </nav>
+  <div class="affiliation">食べログ百名店9年連続受賞中<br>ラーメンにっこう 系列店</div>
+</header>
 <main>
 <section class="hero"><img src="img/oshio-koutarou-2.jpg" alt="青いタイルの前に置いた看板のお塩浩太郎"><div><p>東大前駅から徒歩3分</p><h1><span class="hero-underlined">塩で、ここまで<svg class="hero-underline" viewBox="0 0 420 32" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M6 22 C54 14 102 13 151 12 S257 7 314 12 S387 15 413 9"/><path pathLength="1" d="M35 28 C108 20 179 19 238 20 S340 22 389 16"/></svg></span><br><span class="hero-underlined hero-underlined--second">旨くなる。<svg class="hero-underline" viewBox="0 0 420 32" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path pathLength="1" d="M6 22 C54 14 102 13 151 12 S257 7 314 12 S387 15 413 9"/><path pathLength="1" d="M35 28 C108 20 179 19 238 20 S340 22 389 16"/></svg></span></h1><a class="hero-link" href="#menu">メニューを見る</a></div></section>
 <section class="story" aria-labelledby="story-title">
@@ -74,6 +86,40 @@
 <a href="https://www.rocketnow.co.jp/customer/"><strong>ロケットナウ</strong><span>アプリでお店を探す →</span></a>
 </div>
 </div></section>
+<section id="reviews" class="home-reviews" aria-labelledby="reviews-title">
+  <h2 id="reviews-title">お客様の声</h2>
+  <p>Googleマップと食べログから、お店で選んだ口コミを読みやすく要約しました。人物イラストはイメージです。</p>
+  <div class="review-grid">
+    <article class="review-card"><div class="review-person"><span class="review-icon"><svg viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+      <rect width="52" height="52" fill="#f1d6aa"/>
+      <path d="M5 52c1-12 9-17 21-17s20 5 21 17Z" fill="#315a68"/>
+      <path d="M22 30h8v7a4 4 0 0 1-8 0Z" fill="#edb98e"/>
+      <path d="M15 20c0-7 4-11 11-11s11 4 11 11v4c0 7-4 11-11 11s-11-4-11-11Z" fill="#edb98e"/>
+      <path d="M14 22c0-9 4-14 11-14s12 5 12 13c-3-1-7-5-9-7-3 4-10 6-14 8Z" fill="#3b2b26"/>
+      <path d="M21 23h.1m9.9 0h.1m-8.2 5c1.5 1.5 4.5 1.5 6 0" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M18 27h2m12 0h2" stroke="#b36056" stroke-width="1.3" stroke-linecap="round" opacity=".65"/>
+    </svg></span><p>お塩浩太郎を食べた方</p></div><div class="review-bubble"><h3>塩の後味と味変</h3><p>ボリュームのある一杯なのに、塩の後味はすっきり。卓上の調味料で味を変えながら、最後まで楽しめた！</p></div><a href="https://tabelog.com/tokyo/A1310/A131004/13322843/dtlrvwlst/B533278553/">食べログの元の口コミを見る</a></article>
+    <article class="review-card"><div class="review-person"><span class="review-icon"><svg viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+      <rect width="52" height="52" fill="#d3e3df"/>
+      <path d="M5 52c1-12 9-17 21-17s20 5 21 17Z" fill="#bb6e4e"/>
+      <path d="M22 30h8v7a4 4 0 0 1-8 0Z" fill="#c98b62"/>
+      <path d="M15 20c0-7 4-11 11-11s11 4 11 11v4c0 7-4 11-11 11s-11-4-11-11Z" fill="#c98b62"/>
+      <path d="M13 20c-1-7 4-13 12-13 8 0 13 5 13 13l-6-3-4-5-6 5Z" fill="#252d38"/>
+      <path d="M21 23h.1m9.9 0h.1m-8.2 5c1.5 1.5 4.5 1.5 6 0" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M18 27h2m12 0h2" stroke="#b36056" stroke-width="1.3" stroke-linecap="round" opacity=".65"/>
+    </svg></span><p>麺とチャーシューの感想</p></div><div class="review-bubble"><h3>ちぢれ麺とチャーシュー</h3><p>歯ごたえのあるちぢれ麺と、やわらかい豚肩ロースのチャーシューが印象的！</p></div><a href="https://www.google.com/maps/reviews/data=!4m5!14m4!1m3!1s116008224963861019197!2s0x60188d19877a0485:0x54ab20908650fed7">Googleマップの元の口コミを見る</a></article>
+    <article class="review-card"><div class="review-person"><span class="review-icon"><svg viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+      <rect width="52" height="52" fill="#e7d9e8"/>
+      <path d="M5 52c1-12 9-17 21-17s20 5 21 17Z" fill="#637c53"/>
+      <path d="M22 30h8v7a4 4 0 0 1-8 0Z" fill="#f2bea2"/>
+      <path d="M15 20c0-7 4-11 11-11s11 4 11 11v4c0 7-4 11-11 11s-11-4-11-11Z" fill="#f2bea2"/>
+      <path d="M12 29c0-6-1-12 3-17 3-4 7-6 12-5 8 1 12 7 12 15v8l-5-4v-8c-7 0-11-2-14-4l-3 7 1 6Z" fill="#4c3430"/>
+      <path d="M21 23h.1m9.9 0h.1m-8.2 5c1.5 1.5 4.5 1.5 6 0" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M18 27h2m12 0h2" stroke="#b36056" stroke-width="1.3" stroke-linecap="round" opacity=".65"/>
+    </svg></span><p>店内の雰囲気について</p></div><div class="review-bubble"><h3>一人でも入りやすかった</h3><p>清潔感のある店内。一人で来ている方もいて、初めてでも入りやすかった！</p></div><a href="https://tabelog.com/tokyo/A1310/A131004/13322843/dtlrvwlst/B537939410/">食べログの元の口コミを見る</a></article>
+  </div>
+  <a class="action" href="reviews.html">お客様の声をもっと見る</a>
+</section>
 <section id="visit" class="visit"><div><h2 data-reveal>東大前駅から<br>徒歩3分。</h2><table class="info">
       <tr><th>営業時間</th><td>月〜土　昼 11:30〜15:00／夜 18:00〜21:00<br><span class="muted">祝日も同じ時間で営業します</span></td></tr>
       <tr><th>定休日</th><td>日曜日</td></tr>

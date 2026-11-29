@@ -11,17 +11,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site-header.css">
 </head>
-<body class="sub">
-<header class="site-header"><div class="in">
-  <a class="logo" href="./"><img src="logo.png" alt="お塩浩太郎">お塩浩太郎 東大前店</a>
-  <nav>
-    <a href="./">トップ</a>
+<body class="sub menu-page">
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="お塩浩太郎 東大前店 トップへ"><img src="logo.png" alt="">お塩浩太郎 東大前店</a>
+  <nav aria-label="サイト内案内">
     <a href="menu.html" aria-current="page">メニュー</a>
-    <a href="access.html">アクセス・営業時間</a>
-    <a href="column/">コラム</a>
+    <a href="index.html#delivery">デリバリー</a>
+    <a href="access.html">アクセス</a>
+    <a href="reviews.html">お客様の声</a>
+    <a href="column/index.html">コラム</a>
   </nav>
-</div></header>
+  <div class="affiliation">食べログ百名店9年連続受賞中<br>ラーメンにっこう 系列店</div>
+</header>
 
 <main>
   <section class="card">
@@ -29,9 +32,9 @@
     <p class="muted">値段はすべて税込です。<br>ご注文は店内の券売機か、スマホのキャッシュレス券売機でどうぞ。</p>
 
     <h2>お塩（汁なし）</h2>
-    <div class="photos">
-      <figure class="photo"><img src="img/oshio-koutarou-2.jpg" alt="お塩浩太郎。厚切りチャーシューと背脂、野菜を乗せた汁なし塩ラーメン" loading="lazy"><figcaption>お塩浩太郎</figcaption></figure>
-      <figure class="photo"><img src="img/oshio-lemon.jpg" alt="レモンと肉マシを追加したお塩浩太郎" loading="lazy"><figcaption>レモントッピング（+130円）・肉マシ（+400円）の盛り付け例</figcaption></figure>
+    <div class="photos dish-photos">
+      <figure class="photo dish-photo dish-photo--salt"><span class="dish-photo-frame"><img src="img/oshio-koutarou-2.jpg" alt="お塩浩太郎。厚切りチャーシューと背脂、野菜を乗せた汁なし塩ラーメン" loading="lazy"></span><figcaption>お塩浩太郎</figcaption></figure>
+      <figure class="photo dish-photo dish-photo--lemon"><span class="dish-photo-frame"><img src="img/oshio-lemon.jpg" alt="レモンと肉マシを追加したお塩浩太郎" loading="lazy"></span><figcaption>レモントッピング（+130円）・肉マシ（+400円）の盛り付け例</figcaption></figure>
     </div>
     <ul class="menu">
       <li><div>お塩豆太郎<small>麺160g。はじめての方、量を控えたい方に</small></div><span class="price">950円</span></li>
@@ -40,7 +43,7 @@
     </ul>
 
     <h2 style="margin-top:24px">お醤油（汁なし）</h2>
-    <figure class="photo"><img src="img/oshoyu-koutarou.jpg" alt="お醤油浩太郎" loading="lazy"><figcaption>お醤油浩太郎</figcaption></figure>
+    <figure class="photo dish-photo dish-photo--soy"><span class="dish-photo-frame"><img src="img/oshoyu-angle.jpg" alt="お醤油浩太郎" loading="lazy"></span><figcaption>お醤油浩太郎</figcaption></figure>
     <ul class="menu">
       <li><div>お醤油豆太郎<small>麺160g</small></div><span class="price">950円</span></li>
       <li><div>お醤油浩太郎<small>麺230g</small></div><span class="price">1,050円</span></li>
@@ -48,13 +51,13 @@
     </ul>
 
     <h2 style="margin-top:24px">シンプル醤油まぜそば</h2>
-    <figure class="photo"><img src="img/shoyu-mazesoba.jpg" alt="シンプル醤油まぜそば。チャーシュー1枚と白ネギ" loading="lazy"></figure>
+    <figure class="photo dish-photo"><span class="dish-photo-frame"><img src="img/shoyu-mazesoba.jpg" alt="シンプル醤油まぜそば。チャーシュー1枚と白ネギ" loading="lazy"></span></figure>
     <ul class="menu">
       <li><div>シンプル醤油まぜそば<small>麺はプチ100g・並盛150g・大盛200g・特盛250g・ダブル盛300gから。どれも同じ値段です。チャーシュー1枚と白ネギ、背脂なしのあっさりめ。丼の底のタレとよく混ぜてお召し上がりください</small></div><span class="price">790円</span></li>
     </ul>
 
     <h2 style="margin-top:24px">汁あり</h2>
-    <figure class="photo"><img src="img/shiruari.jpg" alt="汁ありのお塩浩太郎" loading="lazy"></figure>
+    <figure class="photo dish-photo dish-photo--soup"><span class="dish-photo-frame"><img src="img/shiruari.jpg" alt="汁ありのお塩浩太郎" loading="lazy"></span></figure>
     <p>月・水・金の夜に出しています。</p>
 
     <h2 style="margin-top:24px">トッピング</h2>
